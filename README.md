@@ -16,7 +16,7 @@ This is a full-stack implementation of passwordless authentication using the FID
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ArtiomBondar99/FIDO2_Project-Artiom-Aviv-
+git clone https://github.com/ArtiomBondar99/FIDO2_Project-ArtiomBondar-AvivNahum-
 cd webauthn-fido
 ```
 
